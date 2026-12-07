@@ -596,3 +596,60 @@ footer {
     }
 
 }
+
+
+
+.form-group.has-error input:not([type="radio"]),
+.form-group.has-error select,
+.form-group.has-error textarea {
+    border: 2px solid #dc2626;
+    background-color: #fff8f8;
+}
+
+.form-group.has-error input:focus,
+.form-group.has-error select:focus,
+.form-group.has-error textarea:focus {
+    outline: 3px solid rgba(220, 38, 38, 0.15);
+    border-color: #dc2626;
+}
+
+.form-group.has-error > label {
+    color: #b42318;
+}
+
+.field-error {
+    display: block;
+    color: #dc2626;
+    font-family: Arial, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 6px;
+    line-height: 1.5;
+}
+
+.form-group.has-error .radio-group {
+    border: 1px solid #dc2626;
+    background-color: #fff8f8;
+    border-radius: 5px;
+    padding: 12px;
+}
+
+.form-group.has-error .radio-group + .field-error {
+    margin-top: 8px;
+}
+
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+    border-color: #dc2626;
+}
+
+@media (max-width: 600px) {
+    .field-error {
+        font-size: 12px;
+    }
+
+    .form-group.has-error .radio-group {
+        padding: 10px;
+    }
+}
